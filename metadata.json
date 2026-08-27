@@ -1,0 +1,6 @@
+{
+  "name": "Side-by-Side App Comparator",
+  "description": "A split-screen comparison workbench for previewing and inspecting the old and new application versions side-by-side with resizable panes, responsive viewports, and diff modes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
